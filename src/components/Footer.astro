@@ -20,7 +20,7 @@ import { site, planDuSite } from '../data/site';
     </div>
     <div class="flex flex-wrap justify-between gap-3 border-t border-trait-fonce pt-[18px] text-[13px] text-gris-chaud">
       <span>© 2026 Beppe · beppe.fr</span>
-      <span>{site.telephone} · <a href={`mailto:${site.email}`} class="text-gris-chaud hover:text-etincelle">{site.email}</a></span>
+      <span><a href={`tel:${site.telephoneLien}`} class="whitespace-nowrap text-gris-chaud hover:text-etincelle">{site.telephone}</a> · <a href={`mailto:${site.email}`} class="text-gris-chaud hover:text-etincelle">{site.email}</a></span>
     </div>
   </div>
 </footer>
